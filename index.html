@@ -162,11 +162,10 @@ const { useState, useEffect, useRef, Fragment } = React;
 const ABS_A = [
   { id: "cable-crunch", grp: "Abs", name: "Cable Crunch", equip: "Cable, kneeling", sets: 2, repMin: 10, repMax: 20, inc: 2.5, rec: 25, vid: "Jeff Nippard cable crunch technique" },
   { id: "straight-leg-raise", grp: "Abs", name: "Straight Leg Raise", equip: "Bodyweight, lying or hanging", sets: 2, repMin: 10, repMax: 20, inc: 0, rec: 0, vid: "straight leg raise abs technique" },
-  { id: "side-bend", grp: "Abs", name: "Side Bend", equip: "DB in one hand (kg), reps per side", sets: 2, repMin: 10, repMax: 20, inc: 2, rec: 12, vid: "dumbbell side bend technique" },
+  { id: "landmine-rotation", grp: "Abs", name: "Landmine Rotation", equip: "B in a landmine corner (kg of plates on the bar), reps per side", sets: 2, repMin: 10, repMax: 20, inc: 2.5, rec: 5, vid: "landmine rotation technique" },
 ];
 const DELTS = [
   { id: "cable-lat-raise", grp: "Shoulders", name: "Cable Lateral Raise", equip: "Cable, low pulley, single arm (kg per arm)", sets: 3, repMin: 7, repMax: 10, inc: 2.5, rec: 2.5, vid: "Jeff Nippard cable lateral raise technique" },
-  { id: "cable-y-raise", grp: "Shoulders", name: "Cable Y Raise", equip: "Cables crossed, low pulleys (kg per side)", sets: 3, repMin: 7, repMax: 10, inc: 2.5, rec: 2.5, vid: "cable Y raise technique" },
 ];
 const SEATED_FLY = { id: "seated-fly", grp: "Chest", name: "Seated Chest Fly", equip: "Machine (pec deck)", sets: 3, repMin: 7, repMax: 10, inc: 2.5, rec: 20, vid: "Renaissance Periodization pec deck fly technique" };
 const BAYESIAN = { id: "bayesian-curl", grp: "Biceps", name: "Cable Bayesian Curl", equip: "Cable behind you, single arm (kg per arm)", sets: 3, repMin: 7, repMax: 10, inc: 2.5, rec: 5, vid: "Jeff Nippard bayesian cable curl technique" };
@@ -183,7 +182,7 @@ const PROGRAM = [
   {
     id: "chest", name: "Chest", sub: "Chest · Biceps · Shoulders · Abs",
     exercises: [
-      { id: "incline-db-15", grp: "Chest", name: "15° Incline DB Press", equip: "DB (kg per DB), bench at 15°", sets: 3, repMin: 7, repMax: 10, inc: 2, rec: 12, vid: "Jeff Nippard low incline dumbbell press technique" },
+      { id: "incline-db-15", grp: "Chest", name: "Incline DB Press", equip: "DB (kg per DB), bench at 15°", sets: 3, repMin: 7, repMax: 10, inc: 2, rec: 12, vid: "Jeff Nippard low incline dumbbell press technique" },
       SEATED_FLY,
       { id: "chest-press", grp: "Chest", name: "Chest Press", equip: "Machine", sets: 3, repMin: 7, repMax: 10, inc: 2.5, rec: 20, vid: "Renaissance Periodization machine chest press technique" },
       BAYESIAN,
