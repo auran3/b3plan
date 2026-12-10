@@ -18,12 +18,10 @@ const SEATED_FLY = { id: "seated-fly", grp: "Chest", name: "Seated Chest Fly", e
 const BAYESIAN = { id: "bayesian-curl", grp: "Biceps", name: "Cable Bayesian Curl", equip: "Cable behind you, single arm (kg per arm)", sets: 3, repMin: 7, repMax: 10, inc: 2.5, rec: 5, vid: "Jeff Nippard bayesian cable curl technique" };
 const OH_TRI = { id: "oh-triceps", grp: "Triceps", name: "Cable Overhead Triceps Extension", equip: "Cable, rope", sets: 3, repMin: 7, repMax: 10, inc: 2.5, rec: 10, vid: "Jeff Nippard overhead cable triceps extension technique" };
 const LEGS_CORE = [
-  { id: "leg-ext", grp: "Quads + Hamstrings", name: "Leg Extension", equip: "Machine", sets: 3, repMin: 7, repMax: 10, inc: 2.5, rec: 25, vid: "Renaissance Periodization leg extension technique" },
-  { id: "leg-curl", grp: "Quads + Hamstrings", name: "Leg Curl", equip: "Machine", sets: 3, repMin: 7, repMax: 10, inc: 2.5, rec: 25, vid: "Renaissance Periodization seated leg curl technique" },
+  { id: "leg-ext", grp: "Quads", name: "Leg Extension", equip: "Machine", sets: 3, repMin: 7, repMax: 10, inc: 2.5, rec: 25, vid: "Renaissance Periodization leg extension technique" },
   { id: "rdl", grp: "Hamstrings + Calves", name: "Romanian Deadlift", equip: "B (total kg), hinge at the hips", sets: 3, repMin: 7, repMax: 10, inc: 2.5, rec: 30, vid: "Jeff Nippard Romanian deadlift technique" },
   { id: "calf-raise", grp: "Hamstrings + Calves", name: "Calf Raise", equip: "Machine, full stretch at the bottom", sets: 3, repMin: 7, repMax: 10, inc: 5, rec: 40, vid: "Jeff Nippard calf raise technique" },
 ];
-const HIP_THRUST = { id: "hip-thrust", grp: "Squat + Glutes", name: "Hip Thrust", equip: "B across hips, back on a bench (total kg)", sets: 3, repMin: 7, repMax: 10, inc: 5, rec: 40, vid: "Jeff Nippard barbell hip thrust technique" };
 
 const PROGRAM = [
   {
@@ -43,8 +41,7 @@ const PROGRAM = [
     id: "legs", name: "Legs", sub: "Quads · Hamstrings · Calves · Glutes",
     exercises: [
       ...LEGS_CORE,
-      { id: "bench-squat", grp: "Squat + Glutes", name: "Bench Squat", equip: "B on your back, sit down to a bench (total kg)", sets: 3, repMin: 7, repMax: 10, inc: 2.5, rec: 30, vid: "box squat technique" },
-      HIP_THRUST,
+      { id: "bench-squat", grp: "Squat", name: "Bench Squat", equip: "B on your back, sit down to a bench (total kg)", sets: 3, repMin: 7, repMax: 10, inc: 2.5, rec: 30, vid: "box squat technique" },
     ],
   },
   {
@@ -77,8 +74,7 @@ const PROGRAM = [
     id: "lower", name: "Lower Body", sub: "Quads · Hamstrings · Glutes · Calves · Abs",
     exercises: [
       ...LEGS_CORE,
-      { id: "squat", grp: "Squat + Glutes", name: "Squat", equip: "B on your back (total kg)", sets: 3, repMin: 7, repMax: 10, inc: 2.5, rec: 30, vid: "Jeff Nippard barbell squat technique" },
-      HIP_THRUST,
+      { id: "squat", grp: "Squat", name: "Squat", equip: "B on your back (total kg)", sets: 3, repMin: 7, repMax: 10, inc: 2.5, rec: 30, vid: "Jeff Nippard barbell squat technique" },
       { id: "cable-crunch", grp: "Abs", name: "Cable Crunch", equip: "Cable, kneeling", sets: 2, repMin: 10, repMax: 20, inc: 2.5, rec: 25, vid: "Jeff Nippard cable crunch technique" },
       { id: "wood-chopper", grp: "Abs", name: "Cable Wood Chopper", equip: "Cable, high to low (kg), reps per side", sets: 2, repMin: 10, repMax: 20, inc: 2.5, rec: 7.5, vid: "cable wood chopper technique" },
       { id: "russian-twist", grp: "Abs", name: "Russian Twist", equip: "Plate or DB held (kg), reps per side", sets: 2, repMin: 10, repMax: 20, inc: 2.5, rec: 5, vid: "russian twist technique" },
